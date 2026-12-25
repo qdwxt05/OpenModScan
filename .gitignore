@@ -68,4 +68,5 @@ AGENTS.md
 *.log
 src/res/license.txt
 /docs/*.md
+/dist/
 

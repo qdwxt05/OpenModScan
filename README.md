@@ -1,5 +1,7 @@
 # OpenModScan
 
+**English** | [简体中文](README.zh-CN.md)
+
 [![GitHub all releases](https://img.shields.io/github/downloads/sanny32/OpenModScan/total?logo=github&cacheSeconds=3600)](https://github.com/sanny32/OpenModScan/releases)
 [![GitHub release (latest by date)](https://img.shields.io/github/v/release/sanny32/OpenModScan?logo=github&cacheSeconds=3600)](https://github.com/sanny32/OpenModScan/releases/latest)
 [![License](https://img.shields.io/github/license/sanny32/OpenModScan)](LICENSE.md)

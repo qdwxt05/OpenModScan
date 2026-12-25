@@ -1,5 +1,7 @@
-#--------------------------------
+﻿#--------------------------------
 # Includes
+
+  Unicode True
 
   !include "MUI2.nsh"
   !include "LogicLib.nsh"
@@ -9,7 +11,7 @@
 
 #--------------------------------
 # Custom defines
-  !define MUI_ICON ${ICON_FILE}
+  !define MUI_ICON "${ICON_FILE}"
   !define NAME "Open ModScan"
   !define PUBLISHER "Alexandr Ananev"
   !define APPFILE "omodscan.exe"
@@ -19,10 +21,10 @@
   !define UPDATEURL "https://github.com/sanny32/OpenModScan/releases"
 
   !define MUI_WELCOMEFINISHPAGE_BITMAP "${WELCOMEFINISHPAGE_BITMAP}"
-  !define MUI_FINISHPAGE_TEXT "${NAME} v${VERSION} has been installed on your computer."
+  !define MUI_FINISHPAGE_TEXT "$(STR_FINISH_TEXT)"
   !define MUI_FINISHPAGE_RUN
   !define MUI_FINISHPAGE_RUN_FUNCTION LaunchWithProfile
-  !define MUI_FINISHPAGE_RUN_TEXT "Launch ${NAME}"
+  !define MUI_FINISHPAGE_RUN_TEXT "$(STR_LAUNCH_APP)"
   !define MUI_FINISHPAGE_RUN_CHECKED
 
 Function LaunchWithProfile
@@ -44,7 +46,7 @@ FunctionEnd
     !define VERSIONPATCH "0"
     !searchparse ${VERSION} "" VERSIONMAJOR "." VERSIONMINOR "-"
   !endif
-  !searchparse /file ${LICENSE_FILE} "Copyright " COPYRIGHT
+  !searchparse /file "${LICENSE_FILE}" "Copyright " COPYRIGHT
 
 #--------------------------------
 # Variables
@@ -63,21 +65,64 @@ FunctionEnd
   SetCompressorDictSize 64
   VIProductVersion "${VERSIONMAJOR}.${VERSIONMINOR}.${VERSIONPATCH}.${VERSIONBUILD}"
   VIFileVersion    "${VERSIONMAJOR}.${VERSIONMINOR}.${VERSIONPATCH}.${VERSIONBUILD}"
-  VIAddVersionKey /LANG=0 "ProductVersion"   "${VERSION}"
-  VIAddVersionKey /LANG=0 "FileVersion"      "${VERSION}"
-  VIAddVersionKey /LANG=0 "ProductName"      "${NAME}"
-  VIAddVersionKey /LANG=0 "FileDescription"  "${NAME}"
-  VIAddVersionKey /LANG=0 "LegalCopyright"   "Copyright (c) ${COPYRIGHT}"
+
+#--------------------------------
+# Pages
+
+  # Installer pages
+  !insertmacro MUI_PAGE_WELCOME
+  !insertmacro MUI_PAGE_LICENSE "${LICENSE_FILE}"
+  !insertmacro MUI_PAGE_DIRECTORY
+  !insertmacro MUI_PAGE_INSTFILES
+  !insertmacro MUI_PAGE_FINISH
+
+  # Uninstaller pages
+  !insertmacro MUI_UNPAGE_CONFIRM
+  !insertmacro MUI_UNPAGE_INSTFILES
+
+  # Set UI languages (Simplified Chinese default, English fallback)
+  !insertmacro MUI_LANGUAGE "SimpChinese"
+  !insertmacro MUI_LANGUAGE "English"
+
+  VIAddVersionKey /LANG=${LANG_SIMPCHINESE} "ProductVersion"   "${VERSION}"
+  VIAddVersionKey /LANG=${LANG_SIMPCHINESE} "FileVersion"      "${VERSION}"
+  VIAddVersionKey /LANG=${LANG_SIMPCHINESE} "ProductName"      "${NAME}"
+  VIAddVersionKey /LANG=${LANG_SIMPCHINESE} "FileDescription"  "${NAME} 简体中文安装程序"
+  VIAddVersionKey /LANG=${LANG_SIMPCHINESE} "LegalCopyright"   "Copyright (c) ${COPYRIGHT}"
+
+  VIAddVersionKey /LANG=${LANG_ENGLISH} "ProductVersion"   "${VERSION}"
+  VIAddVersionKey /LANG=${LANG_ENGLISH} "FileVersion"      "${VERSION}"
+  VIAddVersionKey /LANG=${LANG_ENGLISH} "ProductName"      "${NAME}"
+  VIAddVersionKey /LANG=${LANG_ENGLISH} "FileDescription"  "${NAME}"
+  VIAddVersionKey /LANG=${LANG_ENGLISH} "LegalCopyright"   "Copyright (c) ${COPYRIGHT}"
+
+#--------------------------------
+# Localized Strings
+
+  LangString STR_FINISH_TEXT ${LANG_SIMPCHINESE} "${NAME} v${VERSION} 已成功安装到您的计算机。"
+  LangString STR_FINISH_TEXT ${LANG_ENGLISH} "${NAME} v${VERSION} has been installed on your computer."
+
+  LangString STR_LAUNCH_APP ${LANG_SIMPCHINESE} "立即启动 ${NAME}"
+  LangString STR_LAUNCH_APP ${LANG_ENGLISH} "Launch ${NAME}"
+
+  LangString STR_WIN_VER_ERR ${LANG_SIMPCHINESE} "本程序需要 Windows $0 或更高版本。$\r$\n$\r$\n不支持当前操作系统，安装无法继续。"
+  LangString STR_WIN_VER_ERR ${LANG_ENGLISH} "This application requires Windows $0 or newer.$\r$\n$\r$\nYour operating system is not supported.$\r$\nInstallation cannot continue."
+
+  LangString STR_WIN_X64_ERR ${LANG_SIMPCHINESE} "本程序需要 64 位 Windows 操作系统。$\r$\n$\r$\n不支持当前 32 位操作系统，安装无法继续。"
+  LangString STR_WIN_X64_ERR ${LANG_ENGLISH} "This application requires 64-bit version of Windows.$\r$\n$\r$\nYour operating system (32-bit) is not supported.$\r$\nInstallation cannot continue."
+
+  LangString STR_REBOOT_PROMPT ${LANG_SIMPCHINESE} "需要重启系统以完成运行库安装。$\r$\n是否立即重启？"
+  LangString STR_REBOOT_PROMPT ${LANG_ENGLISH} "A system restart is required to complete the installation.$\r$\nRestart now?"
+
+  LangString STR_UNINST_RUNNING ${LANG_SIMPCHINESE} "程序正在运行，请先关闭 ${NAME} 后再卸载。"
+  LangString STR_UNINST_RUNNING ${LANG_ENGLISH} "The application is still running. Uninstallation cannot continue."
 
 #--------------------------------
 # Windows Version Check Function
 
 Function ShowVersionError
   Exch $0
-  MessageBox MB_ICONSTOP|MB_OK \
-    "This application requires Windows $0 or newer.$\r$\n$\r$\n\
-    Your operating system is not supported.$\r$\n\
-    Installation cannot continue."
+  MessageBox MB_ICONSTOP|MB_OK "$(STR_WIN_VER_ERR)"
   Pop $0
   Quit
 FunctionEnd
@@ -86,13 +131,10 @@ Function CheckWindowsVersion
   Exch $0
 
    ${IfNot} ${RunningX64}
-    MessageBox MB_ICONSTOP|MB_OK \
-      "This application requires 64-bit version of Windows.$\r$\n$\r$\n\
-      Your operating system (32-bit) is not supported.$\r$\n\
-      Installation cannot continue."
+    MessageBox MB_ICONSTOP|MB_OK "$(STR_WIN_X64_ERR)"
     Quit
   ${EndIf}
-  
+
   ${If} $0 == "10"
     ${IfNot} ${AtLeastWin10}
       Push "10"
@@ -119,7 +161,7 @@ Function CheckWindowsVersion
       Call ShowVersionError
     ${EndIf}
   ${EndIf}
-  
+
   Pop $0
 FunctionEnd
 
@@ -129,23 +171,6 @@ Function .onInit
 FunctionEnd
 
 #--------------------------------
-# Pages
-  
-  # Installer pages
-  !insertmacro MUI_PAGE_WELCOME
-  !insertmacro MUI_PAGE_LICENSE ${LICENSE_FILE}
-  !insertmacro MUI_PAGE_DIRECTORY
-  !insertmacro MUI_PAGE_INSTFILES
-  !insertmacro MUI_PAGE_FINISH
-
-  # Uninstaller pages
-  !insertmacro MUI_UNPAGE_CONFIRM
-  !insertmacro MUI_UNPAGE_INSTFILES
-  
-  # Set UI language
-  !insertmacro MUI_LANGUAGE "English"
-
-#-------------------------------- 
 # Installer Sections
 
   Section
@@ -169,10 +194,10 @@ FunctionEnd
     # There is no option for modifying or repairing the install
     WriteRegDWORD HKLM64 "Software\Microsoft\Windows\CurrentVersion\Uninstall\${NAME}" "NoModify" 1
     WriteRegDWORD HKLM64 "Software\Microsoft\Windows\CurrentVersion\Uninstall\${NAME}" "NoRepair" 1
-    # Set the estimated eize so Add/Remove Programs can accurately report the size
+    # Set the estimated size so Add/Remove Programs can accurately report the size
     ${GetSize} "$INSTDIR" "/S=0K" $0 $1 $2
     IntFmt $0 "0x%08X" $0
-	  WriteRegDWORD HKLM64 "Software\Microsoft\Windows\CurrentVersion\Uninstall\${NAME}" "EstimatedSize" "$0"
+    WriteRegDWORD HKLM64 "Software\Microsoft\Windows\CurrentVersion\Uninstall\${NAME}" "EstimatedSize" "$0"
   SectionEnd
 
 Section "Visual Studio Runtime"
@@ -194,7 +219,7 @@ SectionEnd
 
   Section "Start Menu"
       CreateDirectory "$SMPROGRAMS\${NAME}"
-	    CreateShortCut "$SMPROGRAMS\${NAME}\${NAME}.lnk" "$INSTDIR\${APPFILE}" "" "$INSTDIR\${ICOFILE}"
+      CreateShortCut "$SMPROGRAMS\${NAME}\${NAME}.lnk" "$INSTDIR\${APPFILE}" "" "$INSTDIR\${ICOFILE}"
   SectionEnd
 #--------------------------------
 
@@ -204,7 +229,7 @@ Section -Post
     ; Check if VC Redist indicated reboot is required
     ${If} $RebootRequired == "1"
         MessageBox MB_ICONEXCLAMATION|MB_YESNO \
-            "A system restart is required to complete the installation.$\r$\nRestart now?" \
+            "$(STR_REBOOT_PROMPT)" \
             IDYES DoReboot
 
         ; If user clicked "No", continue silently
@@ -231,7 +256,6 @@ SectionEnd
     ClearErrors
 
     Exch $0
-    # DetailPrint "ASDF - $0\.."
     RMDir "$0\.."
 
     IfErrors Skip
@@ -252,14 +276,14 @@ Section "Uninstall"
   IfErrors ProcessStillRunning ProcessNotFound
 
 ProcessStillRunning:
-  MessageBox MB_ICONEXCLAMATION|MB_OK "The application is still running. Uninstallation cannot continue."
-  Quit 
+  MessageBox MB_ICONEXCLAMATION|MB_OK "$(STR_UNINST_RUNNING)"
+  Quit
 
 ProcessNotFound:
   # Delete Shortcut
   Delete "$DESKTOP\${NAME}.lnk"
 
-# Delete Start Menu Folder
+  # Delete Start Menu Folder
   RMDir /r "$SMPROGRAMS\${NAME}"
 
   # Delete Uninstall
@@ -270,6 +294,6 @@ ProcessNotFound:
   ${RMDirUP} "$INSTDIR"
 
   # Remove uninstaller information from the registry
-	DeleteRegKey HKLM64 "Software\Microsoft\Windows\CurrentVersion\Uninstall\${NAME}"
+  DeleteRegKey HKLM64 "Software\Microsoft\Windows\CurrentVersion\Uninstall\${NAME}"
   DeleteRegKey HKCU64 "Software\${NAME}"
 SectionEnd

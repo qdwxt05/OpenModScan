@@ -1,6 +1,7 @@
 #ifndef MODBUSFUNCTION_H
 #define MODBUSFUNCTION_H
 
+#include <QCoreApplication>
 #include <QModbusPdu>
 
 ///
@@ -46,79 +47,79 @@ public:
         switch(_code & ~QModbusPdu::ExceptionByte)
         {
             case QModbusPdu::ReadCoils:
-                name = "READ COILS";
+                name = QCoreApplication::translate("ModbusFunction", "READ COILS");
                 break;
 
             case QModbusPdu::ReadDiscreteInputs:
-                name = "READ INPUTS";
+                name = QCoreApplication::translate("ModbusFunction", "READ INPUTS");
                 break;
 
             case QModbusPdu::ReadHoldingRegisters:
-                name = "READ HOLDING REGS";
+                name = QCoreApplication::translate("ModbusFunction", "READ HOLDING REGS");
                 break;
 
             case QModbusPdu::ReadInputRegisters:
-                name = "READ INPUT REGS";
+                name = QCoreApplication::translate("ModbusFunction", "READ INPUT REGS");
                 break;
 
             case QModbusPdu::WriteSingleCoil:
-                name = "WRITE SINGLE COIL";
+                name = QCoreApplication::translate("ModbusFunction", "WRITE SINGLE COIL");
                 break;
 
             case QModbusPdu::WriteSingleRegister:
-                name = "WRITE SINGLE REG";
+                name = QCoreApplication::translate("ModbusFunction", "WRITE SINGLE REG");
                 break;
 
             case QModbusPdu::ReadExceptionStatus:
-                name = "READ EXCEPTION STAT";
+                name = QCoreApplication::translate("ModbusFunction", "READ EXCEPTION STAT");
                 break;
 
             case QModbusPdu::Diagnostics:
-                name = "DIAGNOSTICS";
+                name = QCoreApplication::translate("ModbusFunction", "DIAGNOSTICS");
                 break;
 
             case QModbusPdu::GetCommEventCounter:
-                name = "GET COMM EVENT CNT";
+                name = QCoreApplication::translate("ModbusFunction", "GET COMM EVENT CNT");
                 break;
 
             case QModbusPdu::GetCommEventLog:
-                name = "GET COMM EVENT LOG";
+                name = QCoreApplication::translate("ModbusFunction", "GET COMM EVENT LOG");
                 break;
 
             case QModbusPdu::WriteMultipleCoils:
-                name = "WRITE MULT COILS";
+                name = QCoreApplication::translate("ModbusFunction", "WRITE MULT COILS");
                 break;
 
             case QModbusPdu::WriteMultipleRegisters:
-                name = "WRITE MULT REGS";
+                name = QCoreApplication::translate("ModbusFunction", "WRITE MULT REGS");
                 break;
 
             case QModbusPdu::ReportServerId:
-                name = "REPORT SLAVE ID";
+                name = QCoreApplication::translate("ModbusFunction", "REPORT SLAVE ID");
                 break;
 
             case QModbusPdu::ReadFileRecord:
-                name = "READ FILE RECORD";
+                name = QCoreApplication::translate("ModbusFunction", "READ FILE RECORD");
                 break;
 
             case QModbusPdu::WriteFileRecord:
-                name = "WRITE FILE RECORD";
+                name = QCoreApplication::translate("ModbusFunction", "WRITE FILE RECORD");
                 break;
 
             case QModbusPdu::MaskWriteRegister:
-                name = "MASK WRITE REG";
+                name = QCoreApplication::translate("ModbusFunction", "MASK WRITE REG");
                 break;
 
             case QModbusPdu::ReadWriteMultipleRegisters:
-                name = "READ WRITE MULT REGS";
+                name = QCoreApplication::translate("ModbusFunction", "READ WRITE MULT REGS");
                 break;
 
             case QModbusPdu::ReadFifoQueue:
-                name ="READ FIFO QUEUE";
+                name = QCoreApplication::translate("ModbusFunction", "READ FIFO QUEUE");
                 break;
 
             case QModbusPdu::EncapsulatedInterfaceTransport:
-                name = "ENC IFACE TRANSPORT";
+                name = QCoreApplication::translate("ModbusFunction", "ENC IFACE TRANSPORT");
                 break;
 
             default:

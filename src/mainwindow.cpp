@@ -150,6 +150,8 @@ void MainWindow::setLanguage(const QString& lang)
 
         if(_qtTranslator.load(QString("%1/translations/qt_%2").arg(qApp->applicationDirPath(), lang)))
             qApp->installTranslator(&_qtTranslator);
+        else
+            qApp->removeTranslator(&_qtTranslator);
     }
 }
 
@@ -1125,7 +1127,7 @@ void MainWindow::on_actionTextCapture_triggered()
     auto frm = currentMdiChild();
     if(!frm) return;
 
-    auto filename = QFileDialog::getSaveFileName(this, QString(), QString(), "Text files (*.txt)");
+    auto filename = QFileDialog::getSaveFileName(this, QString(), QString(), tr("Text files (*.txt)"));
     if(!filename.isEmpty())
     {
         if(!filename.endsWith(".txt", Qt::CaseInsensitive)) filename += ".txt";

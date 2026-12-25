@@ -7,13 +7,13 @@
         <location filename="../controls/addressbasecombobox.cpp" line="11"/>
         <location filename="../controls/addressbasecombobox.cpp" line="30"/>
         <source>0-based</source>
-        <translation>基地址为-0</translation>
+        <translation>0 基址</translation>
     </message>
     <message>
         <location filename="../controls/addressbasecombobox.cpp" line="12"/>
         <location filename="../controls/addressbasecombobox.cpp" line="34"/>
         <source>1-based</source>
-        <translation>基地址为-1</translation>
+        <translation>1 基址</translation>
     </message>
 </context>
 <context>
@@ -22,13 +22,13 @@
         <location filename="../controls/addressspacecombobox.cpp" line="11"/>
         <location filename="../controls/addressspacecombobox.cpp" line="30"/>
         <source>5-digits</source>
-        <translation>5位数字</translation>
+        <translation>5 位地址</translation>
     </message>
     <message>
         <location filename="../controls/addressspacecombobox.cpp" line="12"/>
         <location filename="../controls/addressspacecombobox.cpp" line="34"/>
         <source>6-digits</source>
-        <translation>6位数字</translation>
+        <translation>6 位地址</translation>
     </message>
 </context>
 <context>
@@ -151,13 +151,13 @@
         <location filename="../controls/byteordercombobox.cpp" line="11"/>
         <location filename="../controls/byteordercombobox.cpp" line="25"/>
         <source>Direct</source>
-        <translation>直接的</translation>
+        <translation>标准顺序</translation>
     </message>
     <message>
         <location filename="../controls/byteordercombobox.cpp" line="12"/>
         <location filename="../controls/byteordercombobox.cpp" line="26"/>
         <source>Swapped</source>
-        <translation>已交换</translation>
+        <translation>字节交换</translation>
     </message>
 </context>
 <context>
@@ -208,7 +208,7 @@
     <message>
         <location filename="../dialogs/dialogaddressscan.cpp" line="1226"/>
         <source>Registers on Query</source>
-        <translation>查询中的寄存器</translation>
+        <translation>单次查询寄存器数</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogaddressscan.cpp" line="1226"/>
@@ -246,7 +246,7 @@
     <message>
         <location filename="../dialogs/dialogabout.ui" line="118"/>
         <source>An Open Source Modbus Master (Client) Utility</source>
-        <translation>一个开源的 Modbus 主站（客户端）工具</translation>
+        <translation>开源 Modbus 主站（客户端）调试工具</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogabout.ui" line="180"/>
@@ -256,7 +256,7 @@
     <message>
         <location filename="../dialogs/dialogabout.ui" line="201"/>
         <source>Components</source>
-        <translation>成分</translation>
+        <translation>组件</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogabout.ui" line="243"/>
@@ -317,7 +317,7 @@
     <message>
         <location filename="../dialogs/dialogabout.cpp" line="136"/>
         <source>Traditional  Chinese</source>
-        <translation>传统中文</translation>
+        <translation>繁体中文</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogabout.cpp" line="141"/>
@@ -335,7 +335,7 @@
     <message>
         <location filename="../dialogs/dialogabout.cpp" line="249"/>
         <source>Email contributer: %1</source>
-        <translation>电子邮件贡献者：%1</translation>
+        <translation>发送邮件给贡献者：%1</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogabout.cpp" line="254"/>
@@ -372,7 +372,7 @@
     <message>
         <location filename="../dialogs/dialogaddressscan.ui" line="214"/>
         <source>Registers on Query: </source>
-        <translation>查询中的寄存器： </translation>
+        <translation>单次查询寄存器数： </translation>
     </message>
     <message>
         <location filename="../dialogs/dialogaddressscan.ui" line="136"/>
@@ -408,7 +408,7 @@
     <message>
         <location filename="../dialogs/dialogaddressscan.ui" line="331"/>
         <source>Table View</source>
-        <translation>主窗口</translation>
+        <translation>表格视图</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogaddressscan.ui" line="401"/>
@@ -428,7 +428,7 @@
     <message>
         <location filename="../dialogs/dialogaddressscan.ui" line="458"/>
         <source>Log View</source>
-        <translation>日志</translation>
+        <translation>日志视图</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogaddressscan.ui" line="525"/>
@@ -443,7 +443,7 @@
     <message>
         <location filename="../dialogs/dialogaddressscan.cpp" line="666"/>
         <source>Pdf files (*.pdf);;CSV files (*.csv)</source>
-        <translation>Pdf 文件 (*.pdf);;CSV 文件 (*.csv)</translation>
+        <translation>PDF 文件 (*.pdf);;CSV 文件 (*.csv)</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogaddressscan.cpp" line="743"/>
@@ -615,7 +615,7 @@
     <message>
         <location filename="../dialogs/dialogconnectiondetails.ui" line="428"/>
         <source>Hardware Flow Control</source>
-        <translation>流控</translation>
+        <translation>硬件流控</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogconnectiondetails.ui" line="437"/>
@@ -640,7 +640,7 @@
     <message>
         <location filename="../dialogs/dialogconnectiondetails.cpp" line="85"/>
         <source>Lookup host failed: </source>
-        <translation>连接失败： </translation>
+        <translation>主机解析失败： </translation>
     </message>
 </context>
 <context>
@@ -663,7 +663,7 @@
     <message>
         <location filename="../dialogs/dialogdisplaydefinition.ui" line="93"/>
         <source>Form Name: </source>
-        <translation>表单名称： </translation>
+        <translation>窗口名称： </translation>
     </message>
     <message>
         <location filename="../dialogs/dialogdisplaydefinition.ui" line="138"/>
@@ -688,12 +688,12 @@
     <message>
         <location filename="../dialogs/dialogdisplaydefinition.ui" line="229"/>
         <source>Log View</source>
-        <translation>日志</translation>
+        <translation>日志视图</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogdisplaydefinition.ui" line="244"/>
         <source>Log View Limit:</source>
-        <translation>日志视图：</translation>
+        <translation>日志条数上限：</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogdisplaydefinition.ui" line="278"/>
@@ -757,7 +757,7 @@
     <message>
         <location filename="../dialogs/dialogforcemultiplecoils.ui" line="33"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Device ID: &lt;span style=&quot; font-weight:700;&quot;&gt;%1&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;设备 ID：&lt;span style=&quot; font-weight:700;&quot;&gt;%1&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;设备地址：&lt;span style=&quot; font-weight:700;&quot;&gt;%1&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogforcemultiplecoils.ui" line="40"/>
@@ -772,22 +772,22 @@
     <message>
         <location filename="../dialogs/dialogforcemultiplecoils.ui" line="81"/>
         <source>Import</source>
-        <translation>进口</translation>
+        <translation>导入</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogforcemultiplecoils.ui" line="104"/>
         <source>Export</source>
-        <translation>出口</translation>
+        <translation>导出</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogforcemultiplecoils.ui" line="126"/>
         <source>Reset</source>
-        <translation>重置</translation>
+        <translation>全部清零</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogforcemultiplecoils.ui" line="143"/>
         <source>Set</source>
-        <translation>放</translation>
+        <translation>全部置位</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogforcemultiplecoils.ui" line="163"/>
@@ -843,12 +843,12 @@
     <message>
         <location filename="../dialogs/dialogforcemultipleregisters.ui" line="81"/>
         <source>Import</source>
-        <translation>进口</translation>
+        <translation>导入</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogforcemultipleregisters.ui" line="104"/>
         <source>Export</source>
-        <translation>出口</translation>
+        <translation>导出</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogforcemultipleregisters.ui" line="20"/>
@@ -858,7 +858,7 @@
     <message>
         <location filename="../dialogs/dialogforcemultipleregisters.ui" line="33"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Device ID: &lt;span style=&quot; font-weight:700;&quot;&gt;%1&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;设备 ID：&lt;span style=&quot; font-weight:700;&quot;&gt;%1&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;设备地址：&lt;span style=&quot; font-weight:700;&quot;&gt;%1&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogforcemultipleregisters.ui" line="40"/>
@@ -873,7 +873,7 @@
     <message>
         <location filename="../dialogs/dialogforcemultipleregisters.ui" line="126"/>
         <source>Reset</source>
-        <translation>重置</translation>
+        <translation>全部清零</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogforcemultipleregisters.ui" line="143"/>
@@ -883,7 +883,7 @@
     <message>
         <location filename="../dialogs/dialogforcemultipleregisters.ui" line="167"/>
         <source>Constant Value</source>
-        <translation>常数值</translation>
+        <translation>固定值</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogforcemultipleregisters.ui" line="367"/>
@@ -949,12 +949,12 @@
     <message>
         <location filename="../dialogs/dialogmaskwriteregiter.ui" line="151"/>
         <source>AND Mask:</source>
-        <translation>与掩码写入:</translation>
+        <translation>与掩码：</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmaskwriteregiter.ui" line="158"/>
         <source>OR Mask:</source>
-        <translation>或掩码写入:</translation>
+        <translation>或掩码：</translation>
     </message>
 </context>
 <context>
@@ -1103,7 +1103,7 @@
     <message>
         <location filename="../dialogs/dialogmodbusscanner.ui" line="239"/>
         <source>Function</source>
-        <translation>功能</translation>
+        <translation>功能码</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmodbusscanner.ui" line="264"/>
@@ -1119,7 +1119,7 @@
     <message>
         <location filename="../dialogs/dialogmodbusscanner.ui" line="359"/>
         <source>Response Timeout</source>
-        <translation>响应超时设置</translation>
+        <translation>响应超时</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmodbusscanner.ui" line="404"/>
@@ -1129,7 +1129,7 @@
     <message>
         <location filename="../dialogs/dialogmodbusscanner.ui" line="413"/>
         <source>Retry On Timeout</source>
-        <translation>在超时后重试</translation>
+        <translation>超时重试</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmodbusscanner.ui" line="430"/>
@@ -1168,7 +1168,7 @@
     <message>
         <location filename="../dialogs/dialogmodbusscanner.ui" line="1006"/>
         <source>Parallel</source>
-        <translation>平行线</translation>
+        <translation>并行</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmodbusscanner.ui" line="1051"/>
@@ -1203,7 +1203,7 @@
     <message>
         <location filename="../dialogs/dialogmodbusscanner.cpp" line="250"/>
         <source>Clear scan results?</source>
-        <translation>扫描结果清晰吗？</translation>
+        <translation>确定要清空扫描结果吗？</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmodbusscanner.cpp" line="71"/>
@@ -1243,12 +1243,12 @@
     <message>
         <location filename="../dialogs/dialogmodbusscanner.cpp" line="461"/>
         <source>Yes</source>
-        <translation>是的</translation>
+        <translation>是</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmodbusscanner.cpp" line="461"/>
         <source>No</source>
-        <translation>不</translation>
+        <translation>否</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmodbusscanner.cpp" line="540"/>
@@ -1326,17 +1326,17 @@
     <message>
         <location filename="../dialogs/dialogmsgparser.ui" line="14"/>
         <source>Modbus Message Parser</source>
-        <translation>Modbus 数据包解析器</translation>
+        <translation>Modbus 报文解析器</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmsgparser.ui" line="25"/>
         <source>RTU Message</source>
-        <translation>RTU数据包</translation>
+        <translation>RTU 报文</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmsgparser.ui" line="64"/>
         <source>TCP Message</source>
-        <translation>TCP数据包</translation>
+        <translation>TCP 报文</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmsgparser.ui" line="103"/>
@@ -1346,7 +1346,7 @@
     <message>
         <location filename="../dialogs/dialogmsgparser.ui" line="123"/>
         <source>Request</source>
-        <translation>数据包是请求数据</translation>
+        <translation>请求报文</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogmsgparser.ui" line="142"/>
@@ -1394,7 +1394,7 @@
     <message>
         <location filename="../dialogs/dialogprintsettings.ui" line="109"/>
         <source>Paper</source>
-        <translation>纸张来源</translation>
+        <translation>纸张</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogprintsettings.ui" line="124"/>
@@ -1479,7 +1479,7 @@
     <message>
         <location filename="../dialogs/dialogprintsettings.cpp" line="181"/>
         <source>Tractor</source>
-        <translation>牵引机</translation>
+        <translation>连续进纸器</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogprintsettings.cpp" line="185"/>
@@ -1499,7 +1499,7 @@
     <message>
         <location filename="../dialogs/dialogprintsettings.cpp" line="197"/>
         <source>Cassette</source>
-        <translation>卡式</translation>
+        <translation>纸盒</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogprintsettings.cpp" line="201"/>
@@ -1517,12 +1517,12 @@
     <message>
         <location filename="../dialogs/dialogprotocolselections.ui" line="26"/>
         <source>Slave Response Timeout</source>
-        <translation>响应超时设置</translation>
+        <translation>从站响应超时</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogprotocolselections.ui" line="60"/>
         <source>250</source>
-        <translation></translation>
+        <translation>250</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogprotocolselections.ui" line="67"/>
@@ -1542,7 +1542,7 @@
     <message>
         <location filename="../dialogs/dialogprotocolselections.ui" line="205"/>
         <source>0</source>
-        <translation></translation>
+        <translation>0</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogprotocolselections.ui" line="212"/>
@@ -1568,17 +1568,17 @@ single-point  write functions 05 and 06.)</source>
     <message>
         <location filename="../dialogs/dialogpulsemode.ui" line="62"/>
         <source>Restore: </source>
-        <translation>恢复： </translation>
+        <translation>恢复方式： </translation>
     </message>
     <message>
         <location filename="../dialogs/dialogpulsemode.ui" line="70"/>
         <source>Previous</source>
-        <translation>以前的</translation>
+        <translation>原值</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogpulsemode.ui" line="75"/>
         <source>Zero</source>
-        <translation>零</translation>
+        <translation>归零</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogpulsemode.ui" line="23"/>
@@ -1619,7 +1619,7 @@ single-point  write functions 05 and 06.)</source>
     <message>
         <location filename="../dialogs/dialogusermsg.ui" line="14"/>
         <source>User Defined Command</source>
-        <translation>用户定义消息</translation>
+        <translation>自定义命令</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogusermsg.ui" line="27"/>
@@ -1659,7 +1659,7 @@ single-point  write functions 05 and 06.)</source>
     <message>
         <location filename="../dialogs/dialogusermsg.ui" line="189"/>
         <source>Make Data</source>
-        <translation>制作数据</translation>
+        <translation>构造数据</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogusermsg.ui" line="176"/>
@@ -1669,7 +1669,7 @@ single-point  write functions 05 and 06.)</source>
     <message>
         <location filename="../dialogs/dialogusermsg.ui" line="217"/>
         <source>Response Buffer</source>
-        <translation>响应</translation>
+        <translation>响应缓冲区</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogusermsg.ui" line="297"/>
@@ -1692,7 +1692,7 @@ single-point  write functions 05 and 06.)</source>
     <message>
         <location filename="../dialogs/dialogwindowsmanager.ui" line="35"/>
         <source>Activate</source>
-        <translation>启用</translation>
+        <translation>激活</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogwindowsmanager.ui" line="48"/>
@@ -1741,7 +1741,7 @@ single-point  write functions 05 and 06.)</source>
         <location filename="../dialogs/dialogwritecoilregister.ui" line="131"/>
         <location filename="../dialogs/dialogwritecoilregister.cpp" line="107"/>
         <source>Auto Simulation: OFF</source>
-        <translation>自动模拟：关闭</translation>
+        <translation>自动仿真：关闭</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogwritecoilregister.ui" line="147"/>
@@ -1764,7 +1764,7 @@ single-point  write functions 05 and 06.)</source>
         <location filename="../dialogs/dialogwritecoilregister.cpp" line="101"/>
         <location filename="../dialogs/dialogwritecoilregister.cpp" line="113"/>
         <source>Auto Simulation: ON</source>
-        <translation>自动模拟：开启</translation>
+        <translation>自动仿真：开启</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogwritecoilregister.cpp" line="141"/>
@@ -1799,12 +1799,12 @@ single-point  write functions 05 and 06.)</source>
         <location filename="../dialogs/dialogwriteholdingregister.ui" line="118"/>
         <location filename="../dialogs/dialogwriteholdingregister.cpp" line="284"/>
         <source>Auto Simulation: OFF</source>
-        <translation>自动模拟：关闭</translation>
+        <translation>自动仿真：关闭</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogwriteholdingregister.ui" line="162"/>
         <source>Bit Pattern: </source>
-        <translation>各位的值: </translation>
+        <translation>各位的值： </translation>
     </message>
     <message>
         <location filename="../dialogs/dialogwriteholdingregister.ui" line="222"/>
@@ -1833,7 +1833,7 @@ single-point  write functions 05 and 06.)</source>
         <location filename="../dialogs/dialogwriteholdingregister.cpp" line="278"/>
         <location filename="../dialogs/dialogwriteholdingregister.cpp" line="291"/>
         <source>Auto Simulation: ON</source>
-        <translation>自动模拟：开启</translation>
+        <translation>自动仿真：开启</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogwriteholdingregister.cpp" line="115"/>
@@ -1843,7 +1843,7 @@ single-point  write functions 05 and 06.)</source>
     <message>
         <location filename="../dialogs/dialogwriteholdingregister.cpp" line="122"/>
         <source>Value, (ANSI): </source>
-        <translation>值，(ANSI)： </translation>
+        <translation>值（ANSI）： </translation>
     </message>
 </context>
 <context>
@@ -1874,7 +1874,7 @@ single-point  write functions 05 and 06.)</source>
     <message>
         <location filename="../formmodsca.ui" line="107"/>
         <source>Address Base:</source>
-        <translation>基地址格式：</translation>
+        <translation>基地址：</translation>
     </message>
     <message>
         <location filename="../formmodsca.ui" line="124"/>
@@ -1889,7 +1889,7 @@ single-point  write functions 05 and 06.)</source>
     <message>
         <location filename="../formmodsca.ui" line="236"/>
         <source>MODBUS Point Type</source>
-        <translation>功能码：寄存器类型</translation>
+        <translation>MODBUS 寄存器类型</translation>
     </message>
     <message>
         <location filename="../formmodsca.cpp" line="80"/>
@@ -1930,7 +1930,7 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../formmodsca.cpp" line="726"/>
         <source>No Scan: Invalid Data Length Specified</source>
-        <translation>指定的数据长度无效</translation>
+        <translation>未扫描：指定的数据长度无效</translation>
     </message>
     <message>
         <location filename="../formmodsca.cpp" line="920"/>
@@ -1951,8 +1951,8 @@ Valid Slave Responses: %2</source>
 <context>
     <name>HexViewButton</name>
     <message>
-        <location filename="../controls/numericlineedit.cpp" line="30"/>
         <location filename="../controls/hexviewbutton.cpp" line="32"/>
+        <location filename="../controls/numericlineedit.cpp" line="30"/>
         <source>Hex View</source>
         <translation>十六进制视图</translation>
     </message>
@@ -2027,7 +2027,7 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../mainwindow.ui" line="14"/>
         <source>Open ModScan</source>
-        <translation></translation>
+        <translation>Open ModScan</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="57"/>
@@ -2108,7 +2108,7 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../mainwindow.ui" line="322"/>
         <source>Open...</source>
-        <translation>打开…</translation>
+        <translation>打开...</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="330"/>
@@ -2221,13 +2221,13 @@ Valid Slave Responses: %2</source>
         <location filename="../mainwindow.ui" line="564"/>
         <location filename="../mainwindow.ui" line="567"/>
         <source>Double (MSRF)</source>
-        <translation>双倍（MSRF）</translation>
+        <translation>双精度浮点（MSRF）</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="582"/>
         <location filename="../mainwindow.ui" line="585"/>
         <source>Double (LSRF)</source>
-        <translation>双倍（LSRF）</translation>
+        <translation>双精度浮点（LSRF）</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="597"/>
@@ -2263,12 +2263,12 @@ Valid Slave Responses: %2</source>
         <location filename="../mainwindow.ui" line="633"/>
         <location filename="../mainwindow.ui" line="636"/>
         <source>User Defined Message</source>
-        <translation>用户定义消息</translation>
+        <translation>自定义消息</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="659"/>
         <source>Main Toolbar</source>
-        <translation>主菜单</translation>
+        <translation>主工具栏</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="717"/>
@@ -2372,7 +2372,7 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../mainwindow.ui" line="212"/>
         <source>Main Bar</source>
-        <translation>主酒吧</translation>
+        <translation>主工具栏</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="641"/>
@@ -2382,7 +2382,7 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../mainwindow.ui" line="646"/>
         <source>Capture Off</source>
-        <translation>捕获关闭</translation>
+        <translation>停止捕获</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="651"/>
@@ -2439,7 +2439,7 @@ Valid Slave Responses: %2</source>
         <location filename="../mainwindow.ui" line="855"/>
         <location filename="../mainwindow.ui" line="858"/>
         <source>Msg Parser</source>
-        <translation>消息解析器</translation>
+        <translation>报文解析器</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="714"/>
@@ -2467,25 +2467,30 @@ Valid Slave Responses: %2</source>
         <translation>地址扫描</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="397"/>
-        <location filename="../mainwindow.cpp" line="463"/>
-        <location filename="../mainwindow.cpp" line="561"/>
-        <location filename="../mainwindow.cpp" line="581"/>
+        <location filename="../mainwindow.cpp" line="399"/>
+        <location filename="../mainwindow.cpp" line="465"/>
+        <location filename="../mainwindow.cpp" line="563"/>
+        <location filename="../mainwindow.cpp" line="583"/>
         <source>XML files (*.xml)</source>
         <translation>XML 文件(*.xml)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1396"/>
+        <location filename="../mainwindow.cpp" line="1130"/>
+        <source>Text files (*.txt)</source>
+        <translation>文本文件 (*.txt)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1398"/>
         <source>%1 was not found</source>
         <translation>%1 未找到</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1397"/>
+        <location filename="../mainwindow.cpp" line="1399"/>
         <source>Failed to open %1</source>
         <translation>打开 %1 失败</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1493"/>
+        <location filename="../mainwindow.cpp" line="1495"/>
         <source>Capture Error:<byte value="xd"/>
  %1</source>
         <translation>捕获错误：
@@ -2515,17 +2520,173 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../modbusclient.cpp" line="633"/>
         <source>Mask Write Register Failure</source>
-        <translation>寄存器写入掩码失败</translation>
+        <translation>掩码写寄存器失败</translation>
     </message>
     <message>
         <location filename="../modbusclient.cpp" line="785"/>
         <source>Mask Register Write Failure</source>
-        <translation>掩码寄存器写入失败</translation>
+        <translation>掩码写寄存器失败</translation>
     </message>
     <message>
         <location filename="../modbusclient.cpp" line="803"/>
         <source>Connection error. %1</source>
         <translation>连接错误：%1</translation>
+    </message>
+</context>
+<context>
+    <name>ModbusException</name>
+    <message>
+        <location filename="../modbusexception.h" line="29"/>
+        <source>ILLEGAL FUNCTION</source>
+        <translation>非法功能码</translation>
+    </message>
+    <message>
+        <location filename="../modbusexception.h" line="32"/>
+        <source>ILLEGAL DATA ADDRESS</source>
+        <translation>非法数据地址</translation>
+    </message>
+    <message>
+        <location filename="../modbusexception.h" line="35"/>
+        <source>ILLEGAL DATA VALUE</source>
+        <translation>非法数据值</translation>
+    </message>
+    <message>
+        <location filename="../modbusexception.h" line="38"/>
+        <source>SERVER DEVICE FAILURE</source>
+        <translation>从站设备故障</translation>
+    </message>
+    <message>
+        <location filename="../modbusexception.h" line="41"/>
+        <source>ACKNOWLEDGE</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <location filename="../modbusexception.h" line="44"/>
+        <source>SERVER DEVICE BUSY</source>
+        <translation>从站设备忙</translation>
+    </message>
+    <message>
+        <location filename="../modbusexception.h" line="47"/>
+        <source>NEGATIVE ACKNOWLEDGEMENT</source>
+        <translation>否定确认</translation>
+    </message>
+    <message>
+        <location filename="../modbusexception.h" line="50"/>
+        <source>MEMORY PARITY ERROR</source>
+        <translation>存储奇偶校验错误</translation>
+    </message>
+    <message>
+        <location filename="../modbusexception.h" line="53"/>
+        <source>GATEWAY PATH UNAVAILABLE</source>
+        <translation>网关路径不可用</translation>
+    </message>
+    <message>
+        <location filename="../modbusexception.h" line="56"/>
+        <source>GATEWAY TARGET DEVICE FAILED TO RESPOND</source>
+        <translation>网关目标设备无响应</translation>
+    </message>
+    <message>
+        <location filename="../modbusexception.h" line="59"/>
+        <source>EXTENDED EXCEPTION</source>
+        <translation>扩展异常</translation>
+    </message>
+</context>
+<context>
+    <name>ModbusFunction</name>
+    <message>
+        <location filename="../modbusfunction.h" line="50"/>
+        <source>READ COILS</source>
+        <translation>读线圈</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="54"/>
+        <source>READ INPUTS</source>
+        <translation>读离散输入</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="58"/>
+        <source>READ HOLDING REGS</source>
+        <translation>读保持寄存器</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="62"/>
+        <source>READ INPUT REGS</source>
+        <translation>读输入寄存器</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="66"/>
+        <source>WRITE SINGLE COIL</source>
+        <translation>写单个线圈</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="70"/>
+        <source>WRITE SINGLE REG</source>
+        <translation>写单个寄存器</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="74"/>
+        <source>READ EXCEPTION STAT</source>
+        <translation>读异常状态</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="78"/>
+        <source>DIAGNOSTICS</source>
+        <translation>诊断</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="82"/>
+        <source>GET COMM EVENT CNT</source>
+        <translation>获取通信事件计数</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="86"/>
+        <source>GET COMM EVENT LOG</source>
+        <translation>获取通信事件日志</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="90"/>
+        <source>WRITE MULT COILS</source>
+        <translation>写多个线圈</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="94"/>
+        <source>WRITE MULT REGS</source>
+        <translation>写多个寄存器</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="98"/>
+        <source>REPORT SLAVE ID</source>
+        <translation>报告从站 ID</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="102"/>
+        <source>READ FILE RECORD</source>
+        <translation>读文件记录</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="106"/>
+        <source>WRITE FILE RECORD</source>
+        <translation>写文件记录</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="110"/>
+        <source>MASK WRITE REG</source>
+        <translation>掩码写寄存器</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="114"/>
+        <source>READ WRITE MULT REGS</source>
+        <translation>读/写多个寄存器</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="118"/>
+        <source>READ FIFO QUEUE</source>
+        <translation>读 FIFO 队列</translation>
+    </message>
+    <message>
+        <location filename="../modbusfunction.h" line="122"/>
+        <source>ENC IFACE TRANSPORT</source>
+        <translation>封装接口传输</translation>
     </message>
 </context>
 <context>
@@ -2563,7 +2724,7 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../controls/modbusmessagewidget.cpp" line="278"/>
         <source>Response (Rx)</source>
-        <translation>响应（Rx)</translation>
+        <translation>响应（Rx）</translation>
     </message>
     <message>
         <location filename="../controls/modbusmessagewidget.cpp" line="308"/>
@@ -2669,7 +2830,7 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../controls/modbusmessagewidget.cpp" line="384"/>
         <source>Input Registers</source>
-        <translation>寄存器输入</translation>
+        <translation>输入寄存器</translation>
     </message>
     <message>
         <location filename="../controls/modbusmessagewidget.cpp" line="394"/>
@@ -2826,17 +2987,17 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../controls/modbusmessagewidget.cpp" line="632"/>
         <source>FIFO Point Address</source>
-        <translation>先进先出点地址</translation>
+        <translation>FIFO 指针地址</translation>
     </message>
     <message>
         <location filename="../controls/modbusmessagewidget.cpp" line="641"/>
         <source>FIFO Count</source>
-        <translation>先进先出队列计数</translation>
+        <translation>FIFO 计数</translation>
     </message>
     <message>
         <location filename="../controls/modbusmessagewidget.cpp" line="642"/>
         <source>FIFO Value Register</source>
-        <translation>先进先出队列值寄存器</translation>
+        <translation>FIFO 数值寄存器</translation>
     </message>
     <message>
         <location filename="../controls/modbusmessagewidget.cpp" line="37"/>
@@ -2872,7 +3033,7 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../controls/outputwidget.cpp" line="569"/>
         <source>Zoom: %1%</source>
-        <translation>飞涨： %1%</translation>
+        <translation>缩放：%1%</translation>
     </message>
     <message>
         <location filename="../controls/outputwidget.cpp" line="1225"/>
@@ -2902,7 +3063,7 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../controls/outputwidget.cpp" line="1255"/>
         <source>Yellow</source>
-        <translation>黄色的</translation>
+        <translation>黄色</translation>
     </message>
     <message>
         <location filename="../controls/outputwidget.cpp" line="1256"/>
@@ -2922,7 +3083,7 @@ Valid Slave Responses: %2</source>
     <message>
         <location filename="../controls/outputwidget.cpp" line="1259"/>
         <source>Orange</source>
-        <translation>橙子</translation>
+        <translation>橙色</translation>
     </message>
     <message>
         <location filename="../controls/outputwidget.cpp" line="1260"/>
@@ -2976,15 +3137,42 @@ Start Address: %2</source>
         <location filename="../dialogs/dialogaddressscan.cpp" line="1049"/>
         <source>Device ID: %1		Length: %2
 Point Type: [%3]</source>
-        <translation>设备地址%1		长度%2
+        <translation>设备地址：%1		长度：%2
 寄存器类型：[%3]</translation>
     </message>
     <message>
         <location filename="../dialogs/dialogaddressscan.cpp" line="1052"/>
         <source>Registers on Query: %1
 Byte Order: %2</source>
-        <translation>请求中的寄存器：%1
+        <translation>单次查询寄存器数：%1
 字节序：%2</translation>
+    </message>
+</context>
+<context>
+    <name>PointTypeComboBox</name>
+    <message>
+        <location filename="../controls/pointtypecombobox.cpp" line="12"/>
+        <location filename="../controls/pointtypecombobox.cpp" line="28"/>
+        <source>01: COIL STATUS</source>
+        <translation>01: 线圈状态</translation>
+    </message>
+    <message>
+        <location filename="../controls/pointtypecombobox.cpp" line="13"/>
+        <location filename="../controls/pointtypecombobox.cpp" line="29"/>
+        <source>02: INPUT STATUS</source>
+        <translation>02: 离散输入状态</translation>
+    </message>
+    <message>
+        <location filename="../controls/pointtypecombobox.cpp" line="14"/>
+        <location filename="../controls/pointtypecombobox.cpp" line="30"/>
+        <source>03: HOLDING REGISTER</source>
+        <translation>03: 保持寄存器</translation>
+    </message>
+    <message>
+        <location filename="../controls/pointtypecombobox.cpp" line="15"/>
+        <location filename="../controls/pointtypecombobox.cpp" line="31"/>
+        <source>04: INPUT REGISTER</source>
+        <translation>04: 输入寄存器</translation>
     </message>
 </context>
 <context>
@@ -3015,22 +3203,22 @@ Byte Order: %2</source>
         <translation>收到无效响应。</translation>
     </message>
     <message>
-        <location filename="../modbustcpclient.cpp" line="153"/>
         <location filename="../modbusrtutcpclient.cpp" line="223"/>
+        <location filename="../modbustcpclient.cpp" line="153"/>
         <source>TCP socket error (%1).</source>
         <translation>TCP 套接字错误(%1)。</translation>
     </message>
     <message>
-        <location filename="../modbustcpclient.cpp" line="279"/>
         <location filename="../modbusrtuclient.cpp" line="422"/>
         <location filename="../modbusrtutcpclient.cpp" line="445"/>
+        <location filename="../modbustcpclient.cpp" line="279"/>
         <source>Request timeout.</source>
         <translation>请求超时。</translation>
     </message>
     <message>
-        <location filename="../modbustcpclient.cpp" line="306"/>
         <location filename="../modbusrtuclient.cpp" line="207"/>
         <location filename="../modbusrtutcpclient.cpp" line="95"/>
+        <location filename="../modbustcpclient.cpp" line="306"/>
         <source>Reply aborted due to connection closure.</source>
         <translation>由于连接关闭，回复已中止。</translation>
     </message>
@@ -3075,7 +3263,7 @@ Byte Order: %2</source>
     <message>
         <location filename="../modbusrtuclient.cpp" line="493"/>
         <source>Device operation is not supported error.</source>
-        <translation>设备操作不受支持的错误信息。</translation>
+        <translation>不支持的设备操作。</translation>
     </message>
     <message>
         <location filename="../modbusrtuclient.cpp" line="497"/>

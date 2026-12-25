@@ -1,6 +1,7 @@
 #ifndef MODBUSEXCEPTION_H
 #define MODBUSEXCEPTION_H
 
+#include <QCoreApplication>
 #include <QModbusPdu>
 
 ///
@@ -25,37 +26,37 @@ public:
         switch (_code)
         {
             case QModbusPdu::IllegalFunction:
-                desc = "ILLEGAL FUNCTION";
+                desc = QCoreApplication::translate("ModbusException", "ILLEGAL FUNCTION");
             break;
             case QModbusPdu::IllegalDataAddress:
-                desc = "ILLEGAL DATA ADDRESS";
+                desc = QCoreApplication::translate("ModbusException", "ILLEGAL DATA ADDRESS");
             break;
             case QModbusPdu::IllegalDataValue:
-                desc = "ILLEGAL DATA VALUE";
+                desc = QCoreApplication::translate("ModbusException", "ILLEGAL DATA VALUE");
             break;
             case QModbusPdu::ServerDeviceFailure:
-                desc = "SERVER DEVICE FAILURE";
+                desc = QCoreApplication::translate("ModbusException", "SERVER DEVICE FAILURE");
             break;
             case QModbusPdu::Acknowledge:
-                desc = "ACKNOWLEDGE";
+                desc = QCoreApplication::translate("ModbusException", "ACKNOWLEDGE");
             break;
             case QModbusPdu::ServerDeviceBusy:
-                desc = "SERVER DEVICE BUSY";
+                desc = QCoreApplication::translate("ModbusException", "SERVER DEVICE BUSY");
             break;
             case QModbusPdu::NegativeAcknowledge:
-                desc = "NEGATIVE ACKNOWLEDGEMENT";
+                desc = QCoreApplication::translate("ModbusException", "NEGATIVE ACKNOWLEDGEMENT");
             break;
             case QModbusPdu::MemoryParityError:
-                desc = "MEMORY PARITY ERROR";
+                desc = QCoreApplication::translate("ModbusException", "MEMORY PARITY ERROR");
             break;
             case QModbusPdu::GatewayPathUnavailable:
-                desc = "GATEWAY PATH UNAVAILABLE";
+                desc = QCoreApplication::translate("ModbusException", "GATEWAY PATH UNAVAILABLE");
             break;
             case QModbusPdu::GatewayTargetDeviceFailedToRespond:
-                desc = "GATEWAY TARGET DEVICE FAILED TO RESPOND";
+                desc = QCoreApplication::translate("ModbusException", "GATEWAY TARGET DEVICE FAILED TO RESPOND");
             break;
             case QModbusPdu::ExtendedException:
-                desc = "EXTENDED EXCEPTION";
+                desc = QCoreApplication::translate("ModbusException", "EXTENDED EXCEPTION");
             break;
         }
         return desc;

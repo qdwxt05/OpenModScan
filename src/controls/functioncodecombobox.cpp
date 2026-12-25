@@ -1,3 +1,4 @@
+#include <QEvent>
 #include <QKeyEvent>
 #include <QLineEdit>
 #include "modbusfunction.h"
@@ -194,6 +195,30 @@ void FunctionCodeComboBox::on_currentTextChanged(const QString& text)
         _currentFunc = funcCode;
         emit functionCodeChanged(_currentFunc);
     }
+}
+
+///
+/// \brief FunctionCodeComboBox::changeEvent
+/// \param e
+///
+void FunctionCodeComboBox::changeEvent(QEvent* e)
+{
+    if (e->type() == QEvent::LanguageChange)
+    {
+        blockSignals(true);
+        if(lineEdit()) lineEdit()->blockSignals(true);
+        for (int i = 0; i < count(); i++)
+        {
+            const auto funcCode = itemData(i).value<QModbusPdu::FunctionCode>();
+            setItemText(i, QString("%1: %2").arg(formatFuncCode(funcCode), ModbusFunction(funcCode)));
+        }
+        if(lineEdit()) lineEdit()->blockSignals(false);
+        blockSignals(false);
+
+        update();
+    }
+
+    QComboBox::changeEvent(e);
 }
 
 ///
