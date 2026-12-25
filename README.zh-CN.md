@@ -10,9 +10,9 @@
 
 本仓库基于上游 [sanny32/OpenModScan](https://github.com/sanny32/OpenModScan)（当前基准版本 `v1.16.2`）进行**深度简体中文汉化与二次开发**，补齐了源码中遗漏的国际化词条、精校了工控专业术语，并提供了开箱即用的 Windows 绿色便携版与简体中文安装程序。
 
-<img width="1292" height="759" alt="主界面（简体中文）" src="docs/assets/screenshots/zh_CN/main.png" />
+<img width="1278" height="753" alt="主界面（简体中文）" src="docs/assets/screenshots/zh_CN/main.png" />
 
-<img width="1292" height="759" alt="连接配置界面" src=".github/assets/omodscan-connect.png" />
+<img width="1278" height="753" alt="连接配置界面（简体中文）" src="docs/assets/screenshots/zh_CN/connect.png" />
 
 ---
 
@@ -65,7 +65,7 @@
 
 实时查看 Tx/Rx 原始字节帧与结构化协议解析结果：
 
-<img width="1292" height="759" alt="Modbus 通信日志（简体中文）" src="docs/assets/screenshots/zh_CN/log.png" />
+<img width="1278" height="753" alt="Modbus 通信日志（简体中文）" src="docs/assets/screenshots/zh_CN/log.png" />
 
 ---
 
@@ -73,19 +73,19 @@
 
 - **Modbus 地址扫描（Address Scan）**：批量扫描指定地址区间并过滤有效响应，支持表格视图与导出 CSV/PDF。
 
-  <img width="952" height="519" alt="Modbus 地址扫描" src=".github/assets/omodscan-address-scan.png" />
+  <img width="942" height="512" alt="Modbus 地址扫描（简体中文）" src="docs/assets/screenshots/zh_CN/address-scan.png" />
 
 - **Modbus 设备扫描器（MODBUS Scanner）**：支持并行扫描 Modbus RTU、Modbus TCP 与 Modbus RTU over TCP 总线上的在线设备与串口参数。
 
-  <img width="803" height="719" alt="Modbus 扫描器（简体中文）" src="docs/assets/screenshots/zh_CN/scanner.png" />
+  <img width="748" height="691" alt="Modbus 扫描器（简体中文）" src="docs/assets/screenshots/zh_CN/scanner.png" />
 
 - **Modbus 报文解析器（Msg Parser）**：手动输入 RTU / TCP 十六进制报文，快速拆解功能码、地址、数据与校验和。
 
-  <img width="674" height="463" alt="Modbus 报文解析器" src=".github/assets/omodscan-msg-parser.png" />
+  <img width="664" height="456" alt="Modbus 报文解析器（简体中文）" src="docs/assets/screenshots/zh_CN/msg-parser.png" />
 
 - **用户自定义命令（User Defined Message）**：自定义功能码与载荷字节并直接收发调试。
 
-  <img width="529" height="722" alt="用户自定义命令" src=".github/assets/omodscan-user-msg.png" />
+  <img width="506" height="751" alt="用户自定义命令（简体中文）" src="docs/assets/screenshots/zh_CN/user-msg.png" />
 
 ---
 
